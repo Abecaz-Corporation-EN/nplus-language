@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:np="https://nplus.dev/schema">
+
+    <application
+        np:name="N+"
+        np:versionName="9.0.15.1-ganh"
+        np:codename="N+ 1">
+
+    </application>
+
+</manifest>

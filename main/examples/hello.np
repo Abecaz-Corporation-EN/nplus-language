@@ -1,0 +1,5 @@
+@lib <studio.library>
+
+program "hello" {
+  show("Hello from the N+!")
+}

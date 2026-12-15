@@ -1,0 +1,20 @@
+[language]
+name = "N+"
+fullname = "N Plus"
+version = "9.0.15.1-ganh"
+codename = "N+ 1"
+
+[language.extension]
+source = ".np"
+
+[language.development]
+implementation = "C"
+type = "Hybrid"
+
+[language.platforms]
+supported = [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android"
+]

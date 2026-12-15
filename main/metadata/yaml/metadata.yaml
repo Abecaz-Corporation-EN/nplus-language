@@ -1,0 +1,15 @@
+name: "N+"
+fullname: "N Plus"
+
+version: "9.0.15.1-ganh"
+codename: "N+ 1"
+
+extension: ".np"
+implementation: "C"
+type: "Hybrid"
+
+platforms:
+  - Linux
+  - Windows
+  - macOS
+  - Android
